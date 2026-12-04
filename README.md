@@ -1,7 +1,6 @@
 # Engineering portfolio
+Upload the contents of this directory to the root of your GitHub Pages repository. Keep assets and projects folders intact. Settings > Pages > main > / (root).
 
-Open index.html to preview locally. Upload the CONTENTS of this folder to your GitHub Pages repository root. In Settings > Pages select Deploy from a branch, main, / (root).
+To add a project, duplicate an existing project HTML page and add a link to projects.html and index.html. Update assets/resume.pdf when your resume changes.
 
-Before submission: replace the résumé notice with your current PDF (put it in assets/resume.pdf and add a link in resume.html); confirm first-person contributions and reflection; add an actual final tricycle photo if available; add actual airfoil plots; verify the public URL and all links on desktop/mobile. The airfoil artwork is illustrative. Flagstaff endpoints are unverified.
-
-To add a project: copy a project HTML file, update its content, and add a card to projects.html and optionally index.html. All styles are in style.css.
+Personal ride GPS tracks, unrelated calculus screenshot, autosave duplicate, raw ride time series and lab datasets are not published. MATLAB scripts are supplied for reference; execution is not verified. Review first-person claims and obtain permission for any team materials before public posting.
